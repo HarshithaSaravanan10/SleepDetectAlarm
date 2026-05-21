@@ -1,0 +1,15 @@
+{
+    "ear_threshold": 0.18,
+    "mar_threshold": 0.4,
+    "sleep_time_threshold": 2.0,
+    "drowsy_time_threshold": 0.8,
+    "volume": 1.0,
+    "alarm_sound": "Digital Beep",
+    "camera_index": 0,
+    "enable_alarms": true,
+    "enable_flashing": true,
+    "enable_screenshots": false,
+    "session_duration_minutes": 25,
+    "low_light_threshold": 40,
+    "head_pose_deviation_threshold": 2.5
+}
